@@ -1,5 +1,3 @@
-# hooper'blog
-
 ![...]( https://github.com/HCThink/h-blog/raw/master/resource/bg.png)
 
 ---
